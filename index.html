@@ -3,74 +3,221 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yuken Technologies</title>
-<meta name="description" content="Yuken Technologies builds research tools for investors: market positioning, company valuation and options analysis in one place. Coming soon.">
-<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0e1418" media="(prefers-color-scheme: dark)">
-<meta property="og:title" content="Yuken Technologies">
-<meta property="og:description" content="Research tools for investors. Coming soon.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://yukentechnologies.com/">
+<title>Yuken Technologies | Research tools for investors</title>
+<meta name="description" content="Yuken Technologies builds research tools for investors who do their own work: market positioning, company valuation and options analysis in one place.">
 <link rel="canonical" href="https://yukentechnologies.com/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e1418'/%3E%3Cpath d='M9 8l7 9v7M23 8l-7 9' fill='none' stroke='%2356c2a6' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-<style>
-  :root {
-    --bg: #f6f4ef; --ink: #131a1f; --muted: #5b6770; --line: #d9d5cb; --accent: #0f7a63; --panel: #ffffff;
-    color-scheme: light;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #0e1418; --ink: #e9eef0; --muted: #93a1aa; --line: #24303a; --accent: #56c2a6; --panel: #131c22; color-scheme: dark; }
-  }
-  * { box-sizing: border-box; }
-  html, body { height: 100%; }
-  body {
-    margin: 0; background: var(--bg); color: var(--ink);
-    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    display: flex; flex-direction: column; min-height: 100%;
-    padding: 0 max(24px, env(safe-area-inset-right)) 0 max(24px, env(safe-area-inset-left));
-  }
-  header, main, footer { width: 100%; max-width: 920px; margin: 0 auto; }
-  header { padding: 28px 0; display: flex; align-items: center; gap: 12px; }
-  .mark { width: 30px; height: 30px; flex: none; }
-  .name { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-size: 20px; letter-spacing: 0.01em; }
-  main { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 40px 0 64px; }
-  .tag { display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase;
-         color: var(--accent); border: 1px solid var(--line); border-radius: 999px; padding: 5px 14px; background: var(--panel); }
-  .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
-  h1 { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-weight: 500;
-       font-size: clamp(38px, 7vw, 68px); line-height: 1.08; letter-spacing: -0.01em; margin: 26px 0 18px; text-wrap: balance; }
-  .lede { font-size: clamp(17px, 2.2vw, 20px); color: var(--muted); max-width: 34em; margin: 0 0 36px; }
-  .areas { list-style: none; margin: 0 0 40px; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0;
-           border-top: 1px solid var(--line); }
-  .areas li { padding: 18px 20px 18px 0; border-bottom: 1px solid var(--line); min-width: 0; }
-  .areas b { display: block; font-weight: 600; }
-  .areas span { color: var(--muted); font-size: 15px; }
-  .contact { color: var(--muted); font-size: 16px; margin: 0; }
-  a { color: var(--accent); text-underline-offset: 3px; }
-  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
-  footer { padding: 22px 0 28px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13.5px; display: flex; flex-wrap: wrap; gap: 6px 24px; justify-content: space-between; }
-  footer p { margin: 0; }
-</style>
+<meta name="theme-color" content="#f4f8f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#071a1c" media="(prefers-color-scheme: dark)">
+<meta property="og:site_name" content="Yuken Technologies">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Yuken Technologies | Research tools for investors">
+<meta property="og:description" content="Yuken Technologies builds research tools for investors who do their own work: market positioning, company valuation and options analysis in one place.">
+<meta property="og:url" content="https://yukentechnologies.com/">
+<meta property="og:image" content="https://yukentechnologies.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Yuken Technologies. Research tools for investors who do their own work.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.className = 'js';</script>
 </head>
 <body>
-<header>
-  <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="var(--ink)"/><path d="M9 8l7 9v7M23 8l-7 9" fill="none" stroke="var(--bg)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  <span class="name">Yuken Technologies</span>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="util">
+    <div class="wrap util-in">
+      <p class="status">The portal is not yet open</p>
+      <a class="util-mail" href="mailto:hello@yukentechnologies.com">hello@yukentechnologies.com</a>
+    </div>
+  </div>
+  <div class="wrap bar">
+    <a class="brand" href="./" aria-label="Yuken Technologies, home"><svg class="mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><path class="mark-bg" d="M0 0h26l10 10v26H0z"/><path class="mark-y" d="M10.5 10.5l7.5 9.5v8M25.5 10.5L18 20"/></svg><span class="brand-text"><span class="brand-name">Yuken</span><span class="brand-sub">Technologies</span></span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span aria-hidden="true"></span>Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="platform.html">Platform</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="login" type="button" aria-disabled="true" title="The client portal is not open yet"><svg viewBox="0 0 14 14" aria-hidden="true" focusable="false"><rect x="2.5" y="6.5" width="9" height="6"/><path d="M4.5 6.5v-2a2.5 2.5 0 0 1 5 0v2"/></svg>Client login <span class="soon">Coming soon</span></button>
+    </nav>
+  </div>
 </header>
-<main>
-  <span class="tag"><span class="dot"></span>Coming soon</span>
-  <h1>Research tools for investors who do their own work.</h1>
-  <p class="lede">Yuken brings market positioning, company valuation and options analysis into one place, with every figure traced to its source.</p>
-  <ul class="areas">
-    <li><b>Positioning</b><span>Who holds what in futures markets, report by report.</span></li>
-    <li><b>Valuation</b><span>Company values built from filed accounts, with the workings shown.</span></li>
-    <li><b>Options</b><span>Pricing, pay-off and scenario analysis for option structures.</span></li>
-  </ul>
-  <p class="contact">Enquiries: <a href="mailto:hello@yukentechnologies.com">hello@yukentechnologies.com</a></p>
+<main id="main">
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-panel on-deep">
+      <div class="hero-text">
+        <p class="eyebrow">Positioning, valuation, options</p>
+        <h1>Research tools for investors who do their own work.</h1>
+        <p class="lede">Yuken brings market positioning, company valuation and options analysis into one place, with every figure traced to its source.</p>
+        <div class="actions">
+          <a class="btn" href="platform.html">See the platform <svg class="arr" viewBox="0 0 22 10" aria-hidden="true" focusable="false"><path d="M0 5h20M16 1l4 4-4 4"/></svg></a>
+          <a class="btn btn--ghost" href="contact.html">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-art"><svg class="gfx" viewBox="0 0 520 422" aria-hidden="true" focusable="false"><rect class="g-panel" x="10.5" y="10.5" width="499" height="240"/><path class="g-rule" d="M10.5 46.5h499M180.5 46.5v204M340.5 46.5v204"/><rect class="g-fill-1" x="28" y="26" width="48" height="5"/><rect class="g-fill-faint" x="86" y="26" width="32" height="5"/><rect class="g-fill-faint" x="128" y="26" width="32" height="5"/><line class="g-rule" x1="100" y1="66" x2="100" y2="202"/><rect class="g-fill-1" x="100" y="72" width="52" height="12"/><rect class="g-fill-2" x="70" y="72" width="30" height="12"/><rect class="g-fill-1" x="100" y="100" width="34" height="12"/><rect class="g-fill-2" x="52" y="100" width="48" height="12"/><rect class="g-fill-1" x="100" y="128" width="60" height="12"/><rect class="g-fill-2" x="82" y="128" width="18" height="12"/><rect class="g-fill-1" x="100" y="156" width="22" height="12"/><rect class="g-fill-2" x="46" y="156" width="54" height="12"/><rect class="g-fill-1" x="100" y="184" width="46" height="12"/><rect class="g-fill-2" x="64" y="184" width="36" height="12"/><g transform="translate(190 66)"><line class="g-rule" x1="0" y1="150.5" x2="140" y2="150.5"/><rect class="g-fill-1 g-soft" x="2" y="104" width="18" height="46"/><rect class="g-fill-1 g-soft" x="26" y="84" width="18" height="20"/><rect class="g-fill-1 g-soft" x="50" y="68" width="18" height="16"/><rect class="g-fill-2" x="74" y="68" width="18" height="18"/><rect class="g-fill-1 g-soft" x="98" y="52" width="18" height="34"/><rect class="g-fill-1" x="122" y="52" width="18" height="98"/></g><g transform="translate(350 66)"><line class="g-rule g-dash" x1="0" y1="88.5" x2="140" y2="88.5"/><path class="g-fill-1 g-softer" d="M67 88l33-48h40v48z"/><path class="g-line-2" d="M0 112C40 110 60 98 78 78S118 46 140 44"/><path class="g-line-1" d="M0 116h48l52-76h40"/><rect class="g-node" x="44" y="112" width="8" height="8"/><rect class="g-node" x="96" y="36" width="8" height="8"/></g><path class="g-panel" d="M50.5 300.5h80l20 20v90h-100z"/><rect class="g-fill-faint" x="62" y="322" width="52" height="4"/><rect class="g-fill-faint" x="62" y="334" width="64" height="4"/><rect class="g-fill-faint" x="62" y="346" width="40" height="4"/><rect class="g-fill-2" x="62" y="360" width="58" height="4"/><rect class="g-fill-faint" x="62" y="374" width="64" height="4"/><rect class="g-fill-faint" x="62" y="386" width="46" height="4"/><path class="g-trace" d="M100.5 250v50"/><rect class="g-node" x="96.5" y="246.5" width="8" height="8"/><rect class="g-node" x="96.5" y="296.5" width="8" height="8"/><path class="g-panel" d="M210.5 300.5h80l20 20v90h-100z"/><rect class="g-fill-faint" x="222" y="322" width="52" height="4"/><rect class="g-fill-faint" x="222" y="334" width="64" height="4"/><rect class="g-fill-faint" x="222" y="346" width="40" height="4"/><rect class="g-fill-2" x="222" y="360" width="58" height="4"/><rect class="g-fill-faint" x="222" y="374" width="64" height="4"/><rect class="g-fill-faint" x="222" y="386" width="46" height="4"/><path class="g-trace" d="M260.5 250v50"/><rect class="g-node" x="256.5" y="246.5" width="8" height="8"/><rect class="g-node" x="256.5" y="296.5" width="8" height="8"/><path class="g-panel" d="M370.5 300.5h80l20 20v90h-100z"/><rect class="g-fill-faint" x="382" y="322" width="52" height="4"/><rect class="g-fill-faint" x="382" y="334" width="64" height="4"/><rect class="g-fill-faint" x="382" y="346" width="40" height="4"/><rect class="g-fill-2" x="382" y="360" width="58" height="4"/><rect class="g-fill-faint" x="382" y="374" width="64" height="4"/><rect class="g-fill-faint" x="382" y="386" width="46" height="4"/><path class="g-trace" d="M420.5 250v50"/><rect class="g-node" x="416.5" y="246.5" width="8" height="8"/><rect class="g-node" x="416.5" y="296.5" width="8" height="8"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <h2 class="statement">Three kinds of analysis in one place. Each figure shows where it came from.</h2>
+    <ul class="link-rows">
+      <li><a href="platform.html#positioning"><span><span class="index">01</span>Positioning</span><svg class="arr" viewBox="0 0 22 10" aria-hidden="true" focusable="false"><path d="M0 5h20M16 1l4 4-4 4"/></svg></a></li>
+      <li><a href="platform.html#valuation"><span><span class="index">02</span>Valuation</span><svg class="arr" viewBox="0 0 22 10" aria-hidden="true" focusable="false"><path d="M0 5h20M16 1l4 4-4 4"/></svg></a></li>
+      <li><a href="platform.html#options"><span><span class="index">03</span>Options</span><svg class="arr" viewBox="0 0 22 10" aria-hidden="true" focusable="false"><path d="M0 5h20M16 1l4 4-4 4"/></svg></a></li>
+      <li><a href="platform.html#sourcing"><span><span class="index">04</span>Traced to source</span><svg class="arr" viewBox="0 0 22 10" aria-hidden="true" focusable="false"><path d="M0 5h20M16 1l4 4-4 4"/></svg></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section band" aria-labelledby="areas-h">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">The portal</p>
+      <h2 id="areas-h">Three areas of research</h2>
+    </div>
+    <ul class="cards">
+      <li class="card">
+        <div class="card-art"><svg class="gfx" viewBox="0 0 320 200" aria-hidden="true" focusable="false"><line class="g-rule" x1="160" y1="10" x2="160" y2="174"/><rect class="g-fill-1" x="160" y="16" width="92" height="12"/><rect class="g-fill-2" x="102" y="16" width="58" height="12"/><rect class="g-fill-1" x="160" y="44" width="64" height="12"/><rect class="g-fill-2" x="74" y="44" width="86" height="12"/><rect class="g-fill-1" x="160" y="72" width="112" height="12"/><rect class="g-fill-2" x="124" y="72" width="36" height="12"/><rect class="g-fill-1" x="160" y="100" width="48" height="12"/><rect class="g-fill-2" x="62" y="100" width="98" height="12"/><rect class="g-fill-1" x="160" y="128" width="84" height="12"/><rect class="g-fill-2" x="98" y="128" width="62" height="12"/><rect class="g-fill-1" x="160" y="156" width="124" height="12"/><rect class="g-fill-2" x="132" y="156" width="28" height="12"/></svg></div>
+        <div class="card-body">
+          <p class="index">01</p>
+          <h3><a href="platform.html#positioning">Positioning</a></h3>
+          <p>Who holds what in futures markets, report by report.</p>
+          <p class="more" aria-hidden="true">More on positioning <svg class="arr" viewBox="0 0 22 10" aria-hidden="true" focusable="false"><path d="M0 5h20M16 1l4 4-4 4"/></svg></p>
+        </div>
+      </li>
+      <li class="card">
+        <div class="card-art"><svg class="gfx" viewBox="0 0 320 200" aria-hidden="true" focusable="false"><line class="g-rule" x1="16" y1="176.5" x2="304" y2="176.5"/><rect class="g-fill-1 g-soft" x="28" y="112" width="34" height="64"/><rect class="g-fill-1 g-soft" x="74" y="84" width="34" height="28"/><rect class="g-fill-1 g-soft" x="120" y="64" width="34" height="20"/><rect class="g-fill-2" x="166" y="64" width="34" height="22"/><rect class="g-fill-1 g-soft" x="212" y="52" width="34" height="34"/><rect class="g-fill-1" x="258" y="52" width="34" height="124"/><path class="g-rule g-dash" d="M62 112.5h12M108 84.5h12M154 64.5h12M200 86.5h12M246 52.5h12"/></svg></div>
+        <div class="card-body">
+          <p class="index">02</p>
+          <h3><a href="platform.html#valuation">Valuation</a></h3>
+          <p>Company values built from filed accounts, with the workings shown.</p>
+          <p class="more" aria-hidden="true">More on valuation <svg class="arr" viewBox="0 0 22 10" aria-hidden="true" focusable="false"><path d="M0 5h20M16 1l4 4-4 4"/></svg></p>
+        </div>
+      </li>
+      <li class="card">
+        <div class="card-art"><svg class="gfx" viewBox="0 0 320 200" aria-hidden="true" focusable="false"><path class="g-rule" d="M120.5 24v152M214.5 24v152"/><line class="g-rule g-dash" x1="16" y1="118.5" x2="304" y2="118.5"/><path class="g-fill-1 g-softer" d="M152 118l62-62h86v62z"/><path class="g-fill-2 g-softer" d="M20 118v32h100l32-32z"/><path class="g-line-2" d="M20 146C100 144 140 128 168 104S250 64 300 60"/><path class="g-line-1" d="M20 150h100l94-94h86"/><rect class="g-node" x="116" y="146" width="8" height="8"/><rect class="g-node" x="210" y="52" width="8" height="8"/></svg></div>
+        <div class="card-body">
+          <p class="index">03</p>
+          <h3><a href="platform.html#options">Options</a></h3>
+          <p>Pricing, pay-off and scenario analysis for option structures.</p>
+          <p class="more" aria-hidden="true">More on options <svg class="arr" viewBox="0 0 22 10" aria-hidden="true" focusable="false"><path d="M0 5h20M16 1l4 4-4 4"/></svg></p>
+        </div>
+      </li>
+    </ul>
+    <p class="caption">The drawings on this site are illustrations. They do not show real data.</p>
+  </div>
+</section>
+
+<section class="section on-deep" aria-labelledby="principle-h">
+  <div class="wrap split">
+    <div class="stack">
+      <p class="eyebrow">The principle</p>
+      <h2 class="display" id="principle-h">Every figure traced to its source.</h2>
+      <p class="lede">A figure you cannot check is hard to rely on. In the portal, each number can be followed back to where it came from.</p>
+      <p><a class="btn" href="platform.html#sourcing">More on sourcing <svg class="arr" viewBox="0 0 22 10" aria-hidden="true" focusable="false"><path d="M0 5h20M16 1l4 4-4 4"/></svg></a></p>
+    </div>
+    <ol class="points">
+      <li>
+        <p class="index">01</p>
+        <h3>Named sources</h3>
+        <p>Positioning comes from the CFTC’s Commitments of Traders. Valuations start from the accounts companies file.</p>
+      </li>
+      <li>
+        <p class="index">02</p>
+        <h3>Workings shown</h3>
+        <p>A valuation is set out step by step. It is not handed over as a single number.</p>
+      </li>
+      <li>
+        <p class="index">03</p>
+        <h3>Your judgement</h3>
+        <p>The tools show the evidence. The conclusions are yours.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="scope-h">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Scope</p>
+      <h2 id="scope-h">What Yuken does, and what it does not.</h2>
+    </div>
+    <div class="scope">
+      <div>
+        <h3>Yuken does</h3>
+        <ul class="yes">
+          <li>Provide research and analysis tools.</li>
+          <li>Trace every figure to its source.</li>
+          <li>Build for individuals who do their own work.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Yuken does not</h3>
+        <ul class="no">
+          <li>Give investment advice.</li>
+          <li>Trade.</li>
+          <li>Manage money.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section band" aria-labelledby="cta-h">
+  <div class="wrap cta">
+    <div>
+      <h2 id="cta-h">The portal is not yet open.</h2>
+      <p>If you have a question about Yuken, write to us.</p>
+    </div>
+    <a class="btn" href="mailto:hello@yukentechnologies.com">hello@yukentechnologies.com <svg class="arr" viewBox="0 0 22 10" aria-hidden="true" focusable="false"><path d="M0 5h20M16 1l4 4-4 4"/></svg></a>
+  </div>
+</section>
+
 </main>
-<footer>
-  <p>&copy; 2026 Yuken Technologies</p>
-  <p>Yuken provides research and analysis tools. It does not give investment advice.</p>
+<footer class="site-footer on-deep">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="./" aria-label="Yuken Technologies, home"><svg class="mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><path class="mark-bg" d="M0 0h26l10 10v26H0z"/><path class="mark-y" d="M10.5 10.5l7.5 9.5v8M25.5 10.5L18 20"/></svg><span class="brand-text"><span class="brand-name">Yuken</span><span class="brand-sub">Technologies</span></span></a>
+      <p>Research tools for investors who do their own work.</p>
+    </div>
+    <nav aria-labelledby="foot-site">
+      <h2 id="foot-site">Site</h2>
+      <ul class="foot-list">
+        <li><a href="./">Home</a></li>
+        <li><a href="platform.html">Platform</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="foot-legal">
+      <h2 id="foot-legal">Legal</h2>
+      <ul class="foot-list">
+        <li><a href="disclaimer.html">Disclaimer</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h2>Contact</h2>
+      <p><a href="mailto:hello@yukentechnologies.com">hello@yukentechnologies.com</a></p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="foot-base">
+      <p>Yuken Technologies provides research and analysis tools. It does not give investment advice, does not trade and does not manage money.</p>
+      <p>&copy; 2026 Yuken Technologies</p>
+    </div>
+  </div>
 </footer>
+<script src="assets/site.js" defer></script>
 </body>
 </html>
