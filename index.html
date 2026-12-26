@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yuken Technologies</title>
+<meta name="description" content="Yuken Technologies builds research tools for investors: market positioning, company valuation and options analysis in one place. Coming soon.">
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1418" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Yuken Technologies">
+<meta property="og:description" content="Research tools for investors. Coming soon.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yukentechnologies.com/">
+<link rel="canonical" href="https://yukentechnologies.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e1418'/%3E%3Cpath d='M9 8l7 9v7M23 8l-7 9' fill='none' stroke='%2356c2a6' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #f6f4ef; --ink: #131a1f; --muted: #5b6770; --line: #d9d5cb; --accent: #0f7a63; --panel: #ffffff;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0e1418; --ink: #e9eef0; --muted: #93a1aa; --line: #24303a; --accent: #56c2a6; --panel: #131c22; color-scheme: dark; }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    display: flex; flex-direction: column; min-height: 100%;
+    padding: 0 max(24px, env(safe-area-inset-right)) 0 max(24px, env(safe-area-inset-left));
+  }
+  header, main, footer { width: 100%; max-width: 920px; margin: 0 auto; }
+  header { padding: 28px 0; display: flex; align-items: center; gap: 12px; }
+  .mark { width: 30px; height: 30px; flex: none; }
+  .name { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-size: 20px; letter-spacing: 0.01em; }
+  main { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 40px 0 64px; }
+  .tag { display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase;
+         color: var(--accent); border: 1px solid var(--line); border-radius: 999px; padding: 5px 14px; background: var(--panel); }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+  h1 { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-weight: 500;
+       font-size: clamp(38px, 7vw, 68px); line-height: 1.08; letter-spacing: -0.01em; margin: 26px 0 18px; text-wrap: balance; }
+  .lede { font-size: clamp(17px, 2.2vw, 20px); color: var(--muted); max-width: 34em; margin: 0 0 36px; }
+  .areas { list-style: none; margin: 0 0 40px; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0;
+           border-top: 1px solid var(--line); }
+  .areas li { padding: 18px 20px 18px 0; border-bottom: 1px solid var(--line); min-width: 0; }
+  .areas b { display: block; font-weight: 600; }
+  .areas span { color: var(--muted); font-size: 15px; }
+  .contact { color: var(--muted); font-size: 16px; margin: 0; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+  footer { padding: 22px 0 28px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13.5px; display: flex; flex-wrap: wrap; gap: 6px 24px; justify-content: space-between; }
+  footer p { margin: 0; }
+</style>
+</head>
+<body>
+<header>
+  <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="var(--ink)"/><path d="M9 8l7 9v7M23 8l-7 9" fill="none" stroke="var(--bg)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <span class="name">Yuken Technologies</span>
+</header>
+<main>
+  <span class="tag"><span class="dot"></span>Coming soon</span>
+  <h1>Research tools for investors who do their own work.</h1>
+  <p class="lede">Yuken brings market positioning, company valuation and options analysis into one place, with every figure traced to its source.</p>
+  <ul class="areas">
+    <li><b>Positioning</b><span>Who holds what in futures markets, report by report.</span></li>
+    <li><b>Valuation</b><span>Company values built from filed accounts, with the workings shown.</span></li>
+    <li><b>Options</b><span>Pricing, pay-off and scenario analysis for option structures.</span></li>
+  </ul>
+  <p class="contact">Enquiries: <a href="mailto:hello@yukentechnologies.com">hello@yukentechnologies.com</a></p>
+</main>
+<footer>
+  <p>&copy; 2026 Yuken Technologies</p>
+  <p>Yuken provides research and analysis tools. It does not give investment advice.</p>
+</footer>
+</body>
+</html>
