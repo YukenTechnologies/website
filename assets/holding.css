@@ -1,0 +1,81 @@
+/* The holding page shown while the site is rebuilt. Colours are the brand's own, light and dark. */
+:root {
+  --bg: #f4f8f7;
+  --text: #0b2326;
+  --muted: #415a59;
+  --accent: #0a6c6c;
+  --on-accent: #ffffff;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #071a1c;
+    --text: #e6f1ee;
+    --muted: #9dbab5;
+    --accent: #5fd2c1;
+    --on-accent: #062a2c;
+    color-scheme: dark;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 2rem max(1rem, env(safe-area-inset-right, 0px)) 2rem max(1rem, env(safe-area-inset-left, 0px));
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Avenir Next", Avenir, "Segoe UI Variable Text", "Segoe UI", "Helvetica Neue", Roboto, "Noto Sans", Arial, sans-serif;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.mark {
+  width: 3rem;
+  height: 3rem;
+}
+
+.mark-bg {
+  fill: var(--accent);
+}
+
+.mark-y {
+  fill: none;
+  stroke: var(--on-accent);
+  stroke-width: 3;
+  stroke-linecap: square;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.brand-name {
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.brand-sub {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
