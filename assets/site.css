@@ -423,36 +423,29 @@ h3,
   color: var(--accent);
 }
 
-.login {
+.nav .login {
   display: inline-flex;
   align-items: center;
   gap: 0.625rem;
-  padding: 0.5rem 0.625rem 0.5rem 0.875rem;
-  border: 1px dashed var(--muted);
-  background: transparent;
-  color: var(--muted);
-  font: inherit;
+  padding: 0.5rem 0.875rem;
+  border: 1px solid var(--accent);
+  color: var(--text);
   font-size: 0.9375rem;
   font-weight: 500;
-  cursor: not-allowed;
+  text-decoration: none;
 }
 
-.login svg {
+.nav .login:hover {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.nav .login svg {
   width: 0.875rem;
   height: 0.875rem;
   fill: none;
   stroke: currentColor;
   stroke-width: 1.5;
-}
-
-.soon {
-  padding: 0.1875rem 0.5rem;
-  background: var(--band);
-  color: var(--muted);
-  font-size: 0.6875rem;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
 }
 
 .menu-btn {
